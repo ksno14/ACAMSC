@@ -1,0 +1,12 @@
+# --- Servidor web (necesario) ---
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+pillow>=11.0
+
+# --- Soporte DICOM (opcional; sin esto los .dcm se rechazan con un mensaje claro) ---
+pydicom>=3.0
+numpy>=2.0
+
+# --- Modelo ACAMSC v1 (YOLO). Instala también torch; en Windows la versión de PyPI es para CPU ---
+ultralytics>=8.3

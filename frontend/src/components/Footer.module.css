@@ -1,0 +1,95 @@
+/* Pie de página azul, el mismo color de los botones (--accent). */
+.footer {
+  padding: 44px 0 52px;
+  background: var(--accent);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.heading {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.members {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.members li {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 2px;
+}
+
+.name {
+  color: #fff;
+}
+
+.email {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.45);
+  text-underline-offset: 3px;
+}
+
+.email:hover {
+  text-decoration-color: #fff;
+}
+
+.email:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.institution {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  align-self: flex-end;
+}
+
+.unalLogo {
+  width: auto;
+  height: 90px;
+  margin-bottom: 12px;
+}
+
+.university {
+  font-weight: 600;
+  color: #fff;
+}
+
+.date {
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .institution {
+    align-items: flex-start;
+    text-align: left;
+    align-self: auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    width: 100%;
+  }
+
+  .members li {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,40 @@
+# Pesos de los modelos (se comparten por Google Drive)
+backend/models/*
+!backend/models/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# Salidas de Ultralytics y datasets descargados
+runs/
+datasets/
+
+# Notebooks: checkpoints y copias de respaldo
+.ipynb_checkpoints/
+*_backup.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Variables de entorno (se versiona solo el ejemplo)
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.log
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
