@@ -76,4 +76,4 @@ frontend/src/
 
 ## Equipo
 
-Tomás Felipe Garzón Gómez · Juan Sebastián Umaña Camacho · Alejandro Vargas Rojas
+Tomás Felipe Garzón Gómez · Juan Sebastián Umaña Camacho 
